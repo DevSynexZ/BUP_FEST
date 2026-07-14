@@ -95,14 +95,14 @@ export default function TerminalDashboardBar() {
               <span className="text-[10px] font-bold text-zinc-400 uppercase tracking-widest mt-1.5">Mins</span>
             </div>
 
-            <span className="text-3xl font-black text-amber-500/40 -translate-y-3">:</span>
+            {/* <span className="text-3xl font-black text-amber-500/40 -translate-y-3">:</span> */}
 
-            <div className="flex flex-col items-center">
+            {/* <div className="flex flex-col items-center">
               <span className="text-4xl md:text-5xl font-black text-zinc-300 tracking-tighter bg-zinc-900/90 px-3.5 py-2 rounded-lg border-2 border-zinc-700/50 shadow-md">
-                {formatNum(timeLeft.seconds)}
+                // {formatNum(timeLeft.seconds)}
               </span>
               <span className="text-[10px] font-bold text-zinc-400 uppercase tracking-widest mt-1.5">Secs</span>
-            </div>
+            </div> */}
           </div>
         </div>
 

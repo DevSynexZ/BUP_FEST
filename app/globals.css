@@ -1,6 +1,14 @@
+/* 1. All @import rules MUST go at the absolute top */
 @import "tailwindcss";
 
 @theme {
+  --animate-marquee-reverse: marquee-reverse 25s linear infinite;
+
+  @keyframes marquee-reverse {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(0%); }
+  }
+
   --color-bg-deep: #030d1a;
   --color-bg-card: rgba(6, 20, 38, 0.6);
   --color-accent-green: #00ff41;
@@ -8,9 +16,15 @@
   --color-accent-yellow: #f2b705;
   --color-text-main: #eef2ff;
   --color-text-muted: #64748b;
-  
   --shadow-glow-cyan: 0 0 30px rgba(34, 211, 238, 0.15);
   --shadow-glow-yellow: 0 0 25px rgba(242, 183, 5, 0.25);
+  
+  --font-cyber: 'Orbitron', sans-serif;
+  
+  /* 2. Map variable to the font family loaded by Next.js or Google Fonts */
+--font-geist-pixel: var(--font-geist-pixel-square), monospace;
+  /* 3. Red glow shadow effect */
+  --shadow-glow-text: 0 0 10px rgba(220, 38, 38, 0.6), 0 0 25px rgba(220, 38, 38, 0.3);
 }
 
 @layer base {
@@ -27,7 +41,7 @@
     position: fixed;
     inset: 0;
     z-index: -1;
-    background-image: 
+    background-image:
       linear-gradient(rgba(34, 211, 238, 0.04) 1px, transparent 1px),
       linear-gradient(90deg, rgba(34, 211, 238, 0.04) 1px, transparent 1px);
     background-size: 50px 50px;
@@ -35,7 +49,7 @@
   }
 }
 
-/* Custom Core 3D Transforms (Tailwind v4 compatible utility styles) */
+/* Custom Core 3D Transforms */
 .panoramic-stage {
   perspective: 1200px !important;
   perspective-origin: center center !important;
